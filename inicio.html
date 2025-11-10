@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Prueba</title>
+    <style>
+        /* Estilos CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Página de Prueba</h1>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>Bienvenido a la Página de Prueba</h2>
+            <p>Esta es una página sencilla con HTML, CSS y JavaScript.</p>
+            <button onclick="changeContent()">Haz clic para cambiar contenido</button>
+        </div>
+
+        <div class="card" id="dynamic-content">
+            <h3>Contenido dinámico</h3>
+            <p>Este contenido cambiará cuando hagas clic en el botón de arriba.</p>
+        </div>
+    </div>
+
+    <script>
+        // Función JavaScript
+        function changeContent() {
+            var dynamicContent = document.getElementById("dynamic-content");
+            dynamicContent.innerHTML = `
+                <h3>¡Contenido Actualizado!</h3>
+                <p>¡Has hecho clic en el botón! Ahora el contenido se ha actualizado.</p>
+            `;
+        }
+    </script>
+</body>
+</html>
